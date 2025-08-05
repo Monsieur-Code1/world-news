@@ -1,6 +1,5 @@
 import { NavLink } from 'react-router-dom';
 import '../Styles/Card.css';
-import '../Styles/Navbar.css';
 export default function Navbar({ language, setLanguage, fromDate, setFromDate, toDate, setToDate }) {
   return (
     <nav
